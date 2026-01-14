@@ -4,17 +4,17 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Cinwaanka",
-    lines: ["Wadada KM4", "Mogadishu, Somalia"],
+    lines: ["shaariqo ", "Garowe,Puntland, Somalia"],
   },
   {
     icon: Phone,
     title: "Telefoonka",
-    lines: ["+252 617 123 456", "+252 617 789 012"],
+    lines: ["+252 907 123 456", "+252 907 789 012"],
   },
   {
     icon: Mail,
     title: "Email",
-    lines: ["info@hayathospital.so", "ballan@hayathospital.so"],
+    lines: ["info@Aminahospital.so", "ballan@aminahospital.so"],
   },
   {
     icon: Clock,
